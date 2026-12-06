@@ -1,0 +1,1004 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE items>
+<items>
+    <row>
+       <FoodId>1</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com ga xoi mo</FoodName>
+       <Description>Com ga chien gion</Description>
+       <Price>45000</Price>
+       <Image>com_ga.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>2</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com suon nuong</FoodName>
+       <Description>Com suon nuong mat ong</Description>
+       <Price>40000</Price>
+       <Image>com_suon.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>3</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com bo luc lac</FoodName>
+       <Description>Com bo luc lac voi rau cu</Description>
+       <Price>55000</Price>
+       <Image>com_bo.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>4</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com ga nuong</FoodName>
+       <Description>Com ga nuong mat ong</Description>
+       <Price>45000</Price>
+       <Image>com_ga_nuong.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>5</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi xao hai san</FoodName>
+       <Description>Mi xao tom muc</Description>
+       <Price>50000</Price>
+       <Image>mi_xao.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>6</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi xao bo</FoodName>
+       <Description>Mi xao bo va rau cai</Description>
+       <Price>45000</Price>
+       <Image>mi_bo.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>7</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi bo kho</FoodName>
+       <Description>Mi bo kho dam da</Description>
+       <Price>40000</Price>
+       <Image>mi_bo_kho.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>8</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Ga ran</FoodName>
+       <Description>Ga ran gion cay</Description>
+       <Price>35000</Price>
+       <Image>ga_ran.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>9</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Ga ran sot cay</FoodName>
+       <Description>Ga chien gion sot cay</Description>
+       <Price>42000</Price>
+       <Image>ga_cay.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>10</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Canh ga chien</FoodName>
+       <Description>Canh ga chien gion</Description>
+       <Price>39000</Price>
+       <Image>canh_ga.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>11</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger bo</FoodName>
+       <Description>Burger bo phomai</Description>
+       <Price>55000</Price>
+       <Image>burger.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>12</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger ga</FoodName>
+       <Description>Burger ga chien gion</Description>
+       <Price>45000</Price>
+       <Image>burger_ga.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>13</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger tom</FoodName>
+       <Description>Burger tom sot dac biet</Description>
+       <Price>60000</Price>
+       <Image>burger_tom.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>14</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza hai san</FoodName>
+       <Description>Pizza tom muc phomai</Description>
+       <Price>99000</Price>
+       <Image>pizza_hs.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>15</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza bo</FoodName>
+       <Description>Pizza bo va phomai</Description>
+       <Price>89000</Price>
+       <Image>pizza_bo.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>16</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Tra dao</FoodName>
+       <Description>Tra dao cam sa</Description>
+       <Price>25000</Price>
+       <Image>tra_dao.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>17</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Tra sua tran chau</FoodName>
+       <Description>Tra sua tran chau duong den</Description>
+       <Price>30000</Price>
+       <Image>tra_sua.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>18</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Nuoc ep cam</FoodName>
+       <Description>Nuoc ep cam tuoi</Description>
+       <Price>28000</Price>
+       <Image>nuoc_cam.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>19</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Khoai tay chien</FoodName>
+       <Description>Khoai tay chien gion</Description>
+       <Price>30000</Price>
+       <Image>khoai.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>20</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Xuc xich chien</FoodName>
+       <Description>Xuc xich chien nong</Description>
+       <Price>25000</Price>
+       <Image>xuc_xich.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>21</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Ca vien chien</FoodName>
+       <Description>Ca vien chien gion</Description>
+       <Price>30000</Price>
+       <Image>ca_vien.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>22</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Tom chien xu</FoodName>
+       <Description>Tom tuoi chien xu</Description>
+       <Price>65000</Price>
+       <Image>tom_chien.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>23</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Muc chien gion</FoodName>
+       <Description>Muc tuoi chien gion</Description>
+       <Price>70000</Price>
+       <Image>muc_chien.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>24</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Mi xao tom muc</FoodName>
+       <Description>Mi xao hai san dac biet</Description>
+       <Price>55000</Price>
+       <Image>mi_tom_muc.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>25</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com tam suon bi cha</FoodName>
+       <Description>Com tam suon bi cha trung</Description>
+       <Price>50000</Price>
+       <Image>com_tam.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>26</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com ga xoi mo dac biet</FoodName>
+       <Description>Com ga xoi mo kem nuoc mam</Description>
+       <Price>55000</Price>
+       <Image>com_ga_xoi_mo.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>27</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com bo sot tieu den</FoodName>
+       <Description>Com bo sot tieu den an kem rau</Description>
+       <Price>60000</Price>
+       <Image>com_bo_tieu_den.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>28</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com chien duong chau</FoodName>
+       <Description>Com chien trung lap xuong tom</Description>
+       <Price>45000</Price>
+       <Image>com_chien.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>29</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com suon trung op la</FoodName>
+       <Description>Com suon nuong va trung op la</Description>
+       <Price>50000</Price>
+       <Image>com_suon_trung.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>30</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com ca kho to</FoodName>
+       <Description>Com ca kho to dam da</Description>
+       <Price>45000</Price>
+       <Image>com_ca_kho.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>31</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com ga xoi mo trung muoi</FoodName>
+       <Description>Com ga chien va trung muoi</Description>
+       <Price>60000</Price>
+       <Image>com_ga_trung_muoi.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>32</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com chien hai san</FoodName>
+       <Description>Com chien tom muc trung</Description>
+       <Price>55000</Price>
+       <Image>com_chien_hai_san.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>33</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi xao gion</FoodName>
+       <Description>Mi xao gion voi rau cu</Description>
+       <Price>45000</Price>
+       <Image>mi_xao_gion.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>34</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi xao thap cam</FoodName>
+       <Description>Mi xao tom muc bo va rau</Description>
+       <Price>55000</Price>
+       <Image>mi_xao_thap_cam.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>35</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi xao ga</FoodName>
+       <Description>Mi xao ga va rau cai</Description>
+       <Price>45000</Price>
+       <Image>mi_xao_ga.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>36</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi xao chay</FoodName>
+       <Description>Mi xao rau cu nam</Description>
+       <Price>40000</Price>
+       <Image>mi_xao_chay.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>37</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi bo luc lac</FoodName>
+       <Description>Mi tron bo luc lac</Description>
+       <Price>60000</Price>
+       <Image>mi_bo_luc_lac.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>38</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi udon xao</FoodName>
+       <Description>Mi udon xao hai san</Description>
+       <Price>65000</Price>
+       <Image>mi_udon.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>39</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi spaghetti bo bam</FoodName>
+       <Description>Mi y sot bo bam ca chua</Description>
+       <Price>65000</Price>
+       <Image>mi_spaghetti.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>40</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi sot kem</FoodName>
+       <Description>Mi sot kem nam va phomai</Description>
+       <Price>70000</Price>
+       <Image>mi_sot_kem.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>41</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Dui ga chien gion</FoodName>
+       <Description>Dui ga chien gion vang</Description>
+       <Price>35000</Price>
+       <Image>dui_ga.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>42</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Uc ga chien xu</FoodName>
+       <Description>Uc ga tam bot chien xu</Description>
+       <Price>40000</Price>
+       <Image>uc_ga.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>43</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Ga ran mat ong</FoodName>
+       <Description>Ga ran phu sot mat ong</Description>
+       <Price>45000</Price>
+       <Image>ga_mat_ong.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>44</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Ga ran phomai</FoodName>
+       <Description>Ga ran sot phomai beo</Description>
+       <Price>50000</Price>
+       <Image>ga_phomai.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>45</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Canh ga sot BBQ</FoodName>
+       <Description>Canh ga sot BBQ dam vi</Description>
+       <Price>45000</Price>
+       <Image>canh_ga_bbq.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>46</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Ga vien chien</FoodName>
+       <Description>Ga vien chien gion</Description>
+       <Price>30000</Price>
+       <Image>ga_vien.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>47</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Combo ga ran 2 mieng</FoodName>
+       <Description>Hai mieng ga ran kem tuong</Description>
+       <Price>75000</Price>
+       <Image>combo_ga_2.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>48</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Combo ga ran gia dinh</FoodName>
+       <Description>Ga ran va khoai tay cho gia dinh</Description>
+       <Price>150000</Price>
+       <Image>combo_ga_gd.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>49</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger bo trung</FoodName>
+       <Description>Burger bo kem trung op la</Description>
+       <Price>60000</Price>
+       <Image>burger_bo_trung.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>50</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger bo nuong</FoodName>
+       <Description>Burger bo nuong va rau tuoi</Description>
+       <Price>65000</Price>
+       <Image>burger_bo_nuong.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>51</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger phomai kep</FoodName>
+       <Description>Burger bo hai lop phomai</Description>
+       <Price>70000</Price>
+       <Image>burger_phomai.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>52</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger ca</FoodName>
+       <Description>Burger ca chien gion</Description>
+       <Price>50000</Price>
+       <Image>burger_ca.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>53</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger ga phomai</FoodName>
+       <Description>Burger ga chien va phomai</Description>
+       <Price>55000</Price>
+       <Image>burger_ga_phomai.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>54</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger xuc xich</FoodName>
+       <Description>Burger xuc xich va rau</Description>
+       <Price>45000</Price>
+       <Image>burger_xuc_xich.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>55</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger bo BBQ</FoodName>
+       <Description>Burger bo sot BBQ</Description>
+       <Price>65000</Price>
+       <Image>burger_bbq.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>56</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Combo burger</FoodName>
+       <Description>Burger kem khoai tay va nuoc</Description>
+       <Price>85000</Price>
+       <Image>combo_burger.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>57</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza phomai</FoodName>
+       <Description>Pizza nhieu phomai</Description>
+       <Price>85000</Price>
+       <Image>pizza_phomai.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>58</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza pepperoni</FoodName>
+       <Description>Pizza xuc xich pepperoni</Description>
+       <Price>95000</Price>
+       <Image>pizza_pepperoni.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>59</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza ga BBQ</FoodName>
+       <Description>Pizza ga sot BBQ</Description>
+       <Price>99000</Price>
+       <Image>pizza_ga_bbq.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>60</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza rau cu</FoodName>
+       <Description>Pizza rau cu va nam</Description>
+       <Price>85000</Price>
+       <Image>pizza_rau_cu.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>61</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza xuc xich</FoodName>
+       <Description>Pizza xuc xich phomai</Description>
+       <Price>89000</Price>
+       <Image>pizza_xuc_xich.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>62</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza bo nam</FoodName>
+       <Description>Pizza bo va nam tuoi</Description>
+       <Price>105000</Price>
+       <Image>pizza_bo_nam.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>63</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza hai san dac biet</FoodName>
+       <Description>Pizza tom muc thanh cua</Description>
+       <Price>120000</Price>
+       <Image>pizza_hs_db.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>64</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza thap cam</FoodName>
+       <Description>Pizza nhieu loai topping</Description>
+       <Price>115000</Price>
+       <Image>pizza_thap_cam.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>65</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Tra sua matcha</FoodName>
+       <Description>Tra sua matcha tran chau</Description>
+       <Price>35000</Price>
+       <Image>tra_sua_matcha.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>66</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Tra sua socola</FoodName>
+       <Description>Tra sua socola beo</Description>
+       <Price>35000</Price>
+       <Image>tra_sua_socola.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>67</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Tra sua khoai mon</FoodName>
+       <Description>Tra sua khoai mon thom ngon</Description>
+       <Price>35000</Price>
+       <Image>tra_sua_khoai_mon.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>68</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Tra vai</FoodName>
+       <Description>Tra vai hat chia</Description>
+       <Price>30000</Price>
+       <Image>tra_vai.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>69</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Tra chanh</FoodName>
+       <Description>Tra chanh tuoi mat</Description>
+       <Price>20000</Price>
+       <Image>tra_chanh.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>70</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Ca phe sua da</FoodName>
+       <Description>Ca phe sua da truyen thong</Description>
+       <Price>25000</Price>
+       <Image>ca_phe_sua.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>71</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Sinh to bo</FoodName>
+       <Description>Sinh to bo tuoi</Description>
+       <Price>40000</Price>
+       <Image>sinh_to_bo.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>72</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Nuoc ep dua hau</FoodName>
+       <Description>Nuoc ep dua hau tuoi</Description>
+       <Price>30000</Price>
+       <Image>nuoc_ep_dua_hau.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>73</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Khoai tay lac pho mai</FoodName>
+       <Description>Khoai tay lac bot pho mai</Description>
+       <Price>35000</Price>
+       <Image>khoai_lac.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>74</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Khoai lang chien</FoodName>
+       <Description>Khoai lang chien gion</Description>
+       <Price>30000</Price>
+       <Image>khoai_lang.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>75</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Xuc xich phomai</FoodName>
+       <Description>Xuc xich nhan phomai</Description>
+       <Price>35000</Price>
+       <Image>xuc_xich_phomai.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>76</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Ca vien sot cay</FoodName>
+       <Description>Ca vien chien sot cay</Description>
+       <Price>35000</Price>
+       <Image>ca_vien_cay.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>77</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Bo vien chien</FoodName>
+       <Description>Bo vien chien gion</Description>
+       <Price>35000</Price>
+       <Image>bo_vien.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>78</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Banh trang tron</FoodName>
+       <Description>Banh trang tron trung cut</Description>
+       <Price>25000</Price>
+       <Image>banh_trang.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>79</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Bap xao bo</FoodName>
+       <Description>Bap xao bo hanh phi</Description>
+       <Price>25000</Price>
+       <Image>bap_xao.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>80</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Nem chua ran</FoodName>
+       <Description>Nem chua ran gion</Description>
+       <Price>40000</Price>
+       <Image>nem_chua_ran.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>81</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Tom chien gion</FoodName>
+       <Description>Tom tuoi tam bot chien</Description>
+       <Price>65000</Price>
+       <Image>tom_gion.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>82</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Tom sot bo toi</FoodName>
+       <Description>Tom sot bo toi thom ngon</Description>
+       <Price>85000</Price>
+       <Image>tom_bo_toi.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>83</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Muc nuong sa te</FoodName>
+       <Description>Muc tuoi nuong sa te</Description>
+       <Price>80000</Price>
+       <Image>muc_sa_te.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>84</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Muc xao sa ot</FoodName>
+       <Description>Muc xao sa ot cay</Description>
+       <Price>75000</Price>
+       <Image>muc_sa_ot.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>85</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Ca hoi ap chao</FoodName>
+       <Description>Ca hoi ap chao sot bo</Description>
+       <Price>120000</Price>
+       <Image>ca_hoi.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>86</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Ca chien mam xoai</FoodName>
+       <Description>Ca chien mam xoai chua ngot</Description>
+       <Price>70000</Price>
+       <Image>ca_chien.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>87</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Cua rang me</FoodName>
+       <Description>Cua rang me chua ngot</Description>
+       <Price>150000</Price>
+       <Image>cua_rang_me.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>88</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Lau hai san</FoodName>
+       <Description>Lau hai san tom muc ca</Description>
+       <Price>180000</Price>
+       <Image>lau_hai_san.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>89</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com ga nuong mat ong</FoodName>
+       <Description>Com ga nuong sot mat ong</Description>
+       <Price>50000</Price>
+       <Image>com_ga_mat_ong.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>90</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi xao bo phomai</FoodName>
+       <Description>Mi xao bo phu phomai</Description>
+       <Price>60000</Price>
+       <Image>mi_bo_phomai.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>91</FoodId>
+       <CategoryId>3</CategoryId>
+       <FoodName>Ga ran sot toi</FoodName>
+       <Description>Ga ran sot bo toi</Description>
+       <Price>45000</Price>
+       <Image>ga_sot_toi.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>92</FoodId>
+       <CategoryId>4</CategoryId>
+       <FoodName>Burger bo nam</FoodName>
+       <Description>Burger bo va nam tuoi</Description>
+       <Price>65000</Price>
+       <Image>burger_nam.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>93</FoodId>
+       <CategoryId>5</CategoryId>
+       <FoodName>Pizza Hawaii</FoodName>
+       <Description>Pizza dua va jambon</Description>
+       <Price>95000</Price>
+       <Image>pizza_hawaii.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>94</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Hong tra sua tuoi</FoodName>
+       <Description>Hong tra sua tuoi</Description>
+       <Price>38000</Price>
+       <Image>hong_tra.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>95</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Banh flan</FoodName>
+       <Description>Banh flan caramel</Description>
+       <Price>15000</Price>
+       <Image>banh_flan.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>96</FoodId>
+       <CategoryId>8</CategoryId>
+       <FoodName>Salad hai san</FoodName>
+       <Description>Salad tom muc rau tuoi</Description>
+       <Price>65000</Price>
+       <Image>salad_hai_san.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>97</FoodId>
+       <CategoryId>1</CategoryId>
+       <FoodName>Com chien trung</FoodName>
+       <Description>Com chien trung va hanh</Description>
+       <Price>35000</Price>
+       <Image>com_chien_trung.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>98</FoodId>
+       <CategoryId>2</CategoryId>
+       <FoodName>Mi tron sot cay</FoodName>
+       <Description>Mi tron sot cay Han Quoc</Description>
+       <Price>45000</Price>
+       <Image>mi_tron_cay.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>99</FoodId>
+       <CategoryId>6</CategoryId>
+       <FoodName>Nuoc ep dua</FoodName>
+       <Description>Nuoc ep dua tuoi</Description>
+       <Price>30000</Price>
+       <Image>nuoc_ep_dua.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+    <row>
+       <FoodId>100</FoodId>
+       <CategoryId>7</CategoryId>
+       <FoodName>Banh chuoi chien</FoodName>
+       <Description>Banh chuoi chien gion</Description>
+       <Price>20000</Price>
+       <Image>banh_chuoi.jpg</Image>
+       <IsAvailable>1</IsAvailable>
+       <Rating>5</Rating>
+    </row>
+</items>
